@@ -25,6 +25,8 @@ While any runner can produce any of these results without restriction, currently
 
 `pyret-autograder-pawtograder` only provides a programmatic interface; for a more convenient experience, use either pawtograder itself[^1] or the `pyret-autograder-cli` package.
 
+[^1]: still a work in progress
+
 Either interface expects a top-level `pawtograder.yml` file conforming to the following format:
 
 ```yml
@@ -38,4 +40,24 @@ graders: # key-value pairs where each key represents the id of the grader, and e
 
 For a more concrete (and possibly more up-to-date :flushed:) specification see the [lib/schema.ts](https://github.com/neu-cs2000/pyret-autograder-pawtograder/blob/master/lib/schema.ts) file.
 
-[^1]: still a work in progress
+### Pawtograder
+
+todo
+
+### pyret-autograder-cli
+
+The pyret-autograder-cli interface can use used easily on any machine running a modern version of [Node.js](https://nodejs.org/en/download) using npx.
+
+All pawtograder specific commands live under the `pawtograder` subcommand so running:
+
+```sh
+npx pyret-autograder-cli pawtograder --help
+```
+
+will print a help menu.
+
+> [!TIP]
+> If you create a node project, and you add `pyret-autograder-cli` as a depedency, 
+> you can simply run `npx pyret-autograder` or just `pyret-autograder` if you add
+> npx executables to your path using [direnv](https://direnv.net/)
+
